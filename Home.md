@@ -49,6 +49,16 @@
 
 **`git commit -am "<이번 확정본에 대한 설명>"`**
 
+### # 이력 확인하기
+
+**`git log`**
+
+**`git log  --oneline`**
+
+**`git log  --oneline --graph`**
+
+**`git log  --oneline --graph -<n>`**
+
 ***
 
 ## gitflow
