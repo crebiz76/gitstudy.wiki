@@ -15,15 +15,29 @@
 
 **`git config --global user.email "<user email>"`**
 
+### # 설정 확인하기
+
+**`git config --global --list`**
+
 ### # 설정하기(Alias 등록하기)
 
 **`git config --global alias.l "log --oneline --all --graph"`**
 
 **`git config --global alias.undo "reset --hard HEAD@{1}"`**
 
-### # 설정 확인하기
+### # 설정하기(Merge & Diff 툴 등록하기)
 
-**`git config --global --list`**
+**`git config --global diff.tool bc3`**
+
+**`git config --global difftool.bc3.path="c:\program files\beyond compare 4\bcompare.exe"`**
+
+**`git config --global difftool.prompt=false`**
+
+**`git config --global merge.tool bc3`**
+
+**`git config --global mergetool.bc3.path="c:\program files\beyond compare 4\bcompare.exe"`**
+
+**`git config --global mergetool.prompt=false`**
 
 ***
 
