@@ -9,6 +9,8 @@
 
 ***
 
+___
+
 ### # 설정하기(사용자 등록하기)
 
 **`git config --global user.name "<user name>"`**
