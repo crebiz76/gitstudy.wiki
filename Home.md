@@ -27,6 +27,28 @@
 
 ***
 
+### # 저장소 만들기
+
+**`git init`**
+
+**`git init <folder name>`**
+
+### # 파일 추가하기
+
+**`git add <file name>`**
+
+**`git add *`**
+
+**`git add .`**
+
+### # 파일 확정하기
+
+**`git commit`**
+
+**`git commit -m "<이번 확정본에 대한 설명>"`**
+
+**`git commit -am "<이번 확정본에 대한 설명>"`**
+
 ***
 
 ## gitflow
@@ -44,7 +66,7 @@
 └ 중앙 집중형 방식은 서버(Server)에 문제 발생 시 작업을 할 수가 없다.
 └ 여러 명의 작업자가 동시에 사용 가능하도록 해야 한다.
 
-### Git-flow 전략
+### Git-flow 전략(실습)
 
 Git-flow 따라하기
 git-flow의 예제를 기반으로 동일하게 구현함으로써 git의 사용법을 익히고 git-flow를 이해한다.
