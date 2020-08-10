@@ -4,9 +4,9 @@
 
 ### # 설정하기(사용자 등록하기)
 
-**`git config --global user.name "<user name>"
+**`git config --global user.name "<user name>"`**
 
-git config --global user.email "<user email>"`**
+**`git config --global user.email "<user email>"`**
 
 ### # 설정하기(Alias 등록하기)
 
