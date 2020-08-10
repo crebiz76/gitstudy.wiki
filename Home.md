@@ -2,6 +2,11 @@
 
 ## git
 
+### # 설치하기
+
+* git : https://git-scm.com/ (git 설치 프로그램)
+* vscode : https://code.visualstudio.com/ (코드 에디터 프로그램)
+
 ### # 설정하기(사용자 등록하기)
 
 **`git config --global user.name "<user name>"`**
@@ -10,9 +15,9 @@
 
 ### # 설정하기(Alias 등록하기)
 
-**`git config --global alias.l "log --oneline --all --graph"  // 로그를 그래픽컬하게 표시 
+**`git config --global alias.l "log --oneline --all --graph"`**
 
-git config --global alias.undo "reset --hard HEAD@{1}" // 작업 내용 되돌리기 `**
+**`git config --global alias.undo "reset --hard HEAD@{1}"`**
 
 ### # 설정 확인하기
 
