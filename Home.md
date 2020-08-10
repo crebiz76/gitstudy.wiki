@@ -113,6 +113,34 @@
 
 **`git merge --no-ff <branch name> // <branch name>의 내용을 현재 branch에 통합하기. (merge commit 생성하기) `**
 
+**`git merge --abort // merge 취소하기. `**
+
+### # 충돌(conflict) 처리하기
+
+**`git mergetool  // merge 툴을 이용하여 conflict 처리하기 `**
+
+***
+
+### # 원격저장소 설정하기(서버 등록하기)
+
+**`git remote add origin <server name> // <server name>의 서버를 등록한다. `**
+
+**`git remote // 원격 저장소 확인하기`**
+
+### # 원격저장소 설정하기(인증하기)
+
+**`ssh-keygen // 인증키 생성`**
+
+**`cd /c/Users/<user name>/.ssh`  // 인증키 생성 확인**
+
+**`cat id_rsa.pub // 인증키 확인 및 복사`**
+
+** 원격저장소에 인증키 등록 **
+
+### # 원격저장소 이용하기 
+
+### # 
+
 ***
 
 
