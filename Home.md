@@ -129,11 +129,11 @@
 
 ### # 원격저장소 설정하기(인증하기)
 
-**`ssh-keygen // 인증키 생성`**
+**`$ssh-keygen // 인증키 생성`**
 
-**`cd /c/Users/<user name>/.ssh  // 인증키 생성 확인`**
+**`$cd /c/Users/<user name>/.ssh  // 인증키 생성 확인`**
 
-**`cat id_rsa.pub // 인증키 확인 및 복사`**
+**`$cat id_rsa.pub // 인증키 확인 및 복사`**
 
 ** 원격저장소에 인증키 등록 **
 
