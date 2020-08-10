@@ -5,7 +5,9 @@
 ### # 설치하기
 
 * git : https://git-scm.com/ (git 설치 프로그램)
-* vscode : https://code.visualstudio.com/ (코드 에디터 프로그램)
+* Visual Studio Code: https://code.visualstudio.com/ (코드 에디터 프로그램)
+
+***
 
 ### # 설정하기(사용자 등록하기)
 
