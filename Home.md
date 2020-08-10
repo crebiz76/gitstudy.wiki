@@ -131,7 +131,7 @@
 
 **`ssh-keygen // 인증키 생성`**
 
-**`cd /c/Users/<user name>/.ssh`  // 인증키 생성 확인**
+**`cd /c/Users/<user name>/.ssh  // 인증키 생성 확인`**
 
 **`cat id_rsa.pub // 인증키 확인 및 복사`**
 
@@ -139,10 +139,19 @@
 
 ### # 원격저장소 이용하기 
 
-### # 
+**`git fetch origin <branch name> // <branch name>의 원격저장소 내용을 가져오기`**
+
+**`git pull origin <branch name> // <branch name>의 원격저장소 내용을 가져와서 merge하기`**
+
+**`git push origin // 로컬저장소 내용을 <server>에 발행하기`**
 
 ***
 
+### # 기타
+
+**`git rebase`**
+
+**`git cherry-pick`**
 
 ## gitflow
 
