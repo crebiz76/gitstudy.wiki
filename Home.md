@@ -36,10 +36,10 @@ git-flow의 예제를 기반으로 동일하게 구현함으로써 git의 사용
 ```echo "master" > master.txt```
 
 추가
-git add master.txt
+`git add master.txt`
 
 커밋
-git commit -am "master 1"
+`git commit -am "master 1"`
 
 태그
 git tag 0.1
