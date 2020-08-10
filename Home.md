@@ -153,6 +153,8 @@
 
 **`git cherry-pick`**
 
+***
+
 ## gitflow
 
 ### Git-flow 전략의 필요성
