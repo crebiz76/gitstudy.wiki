@@ -79,6 +79,17 @@
 
 ***
 
+### # 확정 변경하기
+
+**`git commit --amend -m "변경할 메시지" // 마지막 commit 메시지만 변경한다. `**
+
+**`git revert <commit id> // <commit id> 버전으로 되돌린다. 이력은 유지한다. `**
+
+**`git reset <commit id> // <commit id> 버전으로 되돌린다. 이력은 삭제한다. `**
+
+
+
+
 ## gitflow
 
 ### Git-flow 전략의 필요성
