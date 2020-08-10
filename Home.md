@@ -2,6 +2,15 @@
 
 ## git
 
+### # 설정하기(사용자 등록하기)
+
+**`git config --global user.name "<user name>"
+git config --global user.email "<user email>"`**
+
+### # 설정 확인하기
+
+**`git config --list`**
+
 
 ## Git-flow 전략의 필요성
 하나의 제품을 만들기 위해 여러 아이템들의 통합 개발이 필요하다.
