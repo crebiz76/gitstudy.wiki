@@ -87,7 +87,33 @@
 
 **`git reset <commit id> // <commit id> 버전으로 되돌린다. 이력은 삭제한다. `**
 
+### # 확정 취소하기
 
+**`git reset --soft HEAD^ // 최종 커밋(HEAD) 취소. Index와 변경된 파일은 남아있다.`**
+
+**`git reset (--mixed) HEAD^ // 최종 커밋(HEAD) 취소. 변경된 파일은 남아있다.`**
+
+**`git reset --hard HEAD^ // 최종 커밋(HEAD) 취소하고 변경된 파일까지 복구한다. `**
+
+### # 브랜치 사용하기
+
+**`git branch <branch name>  // <branch name>으로 branch 생성`**
+
+**`git branch -d <branch name> // <branch name>의 branch 삭제`**
+
+**`git branch // branch 확인하기`** 
+
+**`git checkout <branch name> // <branch name>의 branch로 이동하기`**
+
+**`git checkout -b <branch name> // <branch name>의 branch를 생성하고 이동하기`**
+
+### # 통합(merge) 하기 
+
+**`git merge <branch name> // <branch name>의 내용을 현재 branch에 통합하기. `**
+
+**`git merge --no-ff <branch name> // <branch name>의 내용을 현재 branch에 통합하기. (merge commit 생성하기) `**
+
+***
 
 
 ## gitflow
