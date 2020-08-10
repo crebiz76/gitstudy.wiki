@@ -24,13 +24,16 @@ git-flow의 예제를 기반으로 동일하게 구현함으로써 git의 사용
 시간의 흐름대로 작성한다. 각 브랜치는 브랜치명과 동일한 텍스트 파일(.txt)을 만든다.
 
 저장소 초기화
+
 ```git init gitflow_ex```
 
 폴더 이동
-cd gitflow_ex
+
+```cd gitflow_ex```
 
 파일 생성(master.txt)
-echo "master" > master.txt
+
+```echo "master" > master.txt```
 
 추가
 git add master.txt
