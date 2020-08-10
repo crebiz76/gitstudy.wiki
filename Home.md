@@ -5,11 +5,20 @@
 ### # 설정하기(사용자 등록하기)
 
 **`git config --global user.name "<user name>"
+
 git config --global user.email "<user email>"`**
+
+### # 설정하기(Alias 등록하기)
+
+**`git config --global alias.l "log --oneline --all --graph"  // 로그를 그래픽컬하게 표시 
+
+git config --global alias.undo "reset --hard HEAD@{1}" // 작업 내용 되돌리기 `**
 
 ### # 설정 확인하기
 
-**`git config --list`**
+**`git config --global --list`**
+
+
 
 
 ## Git-flow 전략의 필요성
