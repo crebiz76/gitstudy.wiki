@@ -174,6 +174,8 @@
 
 [git-flow ](https://images.app.goo.gl/NJDsqcPLAUF2Houw8)
 
+![git-flow](https://images.app.goo.gl/NJDsqcPLAUF2Houw8)
+
 Git-flow 따라하기
 git-flow의 예제를 기반으로 동일하게 구현함으로써 git의 사용법을 익히고 git-flow를 이해한다.
 
